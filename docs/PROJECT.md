@@ -39,7 +39,7 @@ Every feature identified during Phase 0 Survey is mapped to a definitive milesto
 | 4 | Uptime Kuma Service Monitoring | Monitor Cockpit, Samba, LAM, GLPI, and Veyon endpoints on port 3001 with active probes. | M1 | Survey 2 / R1 |
 | 5 | Samba-AD Domain Controller | Provision Samba-AD DC mode with domain `LYUX.LAN`, Kerberos realm, and organizational units (OUs). | M2 | Survey 2 / R1 |
 | 6 | LDAP Account Manager (LAM) Configuration | Provide official `lyux.conf` profile for LAM connected to Samba-AD LDAP tree with OU mapping. | M2 | Survey 2 / R1 |
-| 7 | Mandatory Test Accounts Provisioning | Import and provision the 7 required test accounts (Lucas Martin, Emma Bernard, Hugo Dubois, Léa Thomas, M. Durand, Mme Leroy, Claire Vie-Sco) with groups and passwords. | M2 | Survey 1 & 2 / Acceptance Criteria |
+| 7 | Mandatory Test Accounts Provisioning | Import and provision lab test accounts with groups and randomly generated passwords at deployment time. | M2 | Survey 1 & 2 / Acceptance Criteria |
 | 8 | Shared Storage CIFS/NFS Architecture | Configure `/homes/<user>` and `/classes/<salle>/` with separate Distribution (RO) and Dépôt (WO) shares and ACLs. | M2 | Survey 2 / R1 |
 | 9 | Disk Quotas Enforcement | Implement quota limits (5 GB eleves, 20 GB profs) on user shares via Samba/filesystem. | M2 | Survey 2 / R1 |
 | 10 | KDE Plasma Desktop Base | Debian/KDE Plasma graphical environment running on X11 backend for display stability and Veyon hooks. | M3 | Survey 3 / R2 |
@@ -101,17 +101,13 @@ Every feature identified during Phase 0 Survey is mapped to a definitive milesto
   - Private key: `/etc/veyon/keys/private/teacher/key` (Mode 0440, root:enseignants, present on `*-prof` only).
   - Public key: `/etc/veyon/keys/public/teacher/key` (Mode 0444, root:root, present on all workstations).
 
-### 3. Test Accounts Contract
+### 3. Test Accounts Contract (générés dynamiquement en lab uniquement)
 | Username | Full Name | Group / Role | Default Password | Assigned Room / Class |
 |----------|-----------|--------------|------------------|-----------------------|
-| `lucas.martin` | Lucas Martin | `eleves` | `LyuX@2026!` | 1G1 (Salle B204) |
-| `emma.bernard` | Emma Bernard | `eleves` | `LyuX@2026!` | 1G1 (Salle B204) |
-| `hugo.dubois` | Hugo Dubois | `eleves` | `LyuX@2026!` | 1G2 (Salle S102) |
-| `lea.thomas` | Léa Thomas | `eleves` | `LyuX@2026!` | 1G2 (Salle S102) |
-| `thomas.durand` | M. Thomas Durand | `enseignants` | `REDACTED` | Salle B204 (NSI/Maths) |
-| `sophie.leroy` | Mme Sophie Leroy | `enseignants` | `REDACTED` | Salle S102 (Sciences) |
-| `claire.viesco` | Claire Dupont | `viesco` | `REDACTED` | Administration |
-| `alain.direction` | Alain Delon | `direction` | `REDACTED` | Direction |
+| `eleve.test1` | Élève Test 1 | `eleves` | `<généré au déploiement>` | 1G1 (Salle B204) |
+| `prof.test1` | Enseignant Test 1 | `enseignants` | `<généré au déploiement>` | Salle B204 (NSI/Maths) |
+| `viesco.test1` | Vie Scolaire Test | `viesco` | `<généré au déploiement>` | Administration |
+| `direction.test1` | Direction Test | `direction` | `<généré au déploiement>` | Direction |
 
 ---
 
@@ -124,7 +120,7 @@ To ensure strict isolation between concurrent subagents:
 - **Milestone 3 (Client KDE, Calamares, Session)**:
   - Exclusive ownership: `projects/lyux-ansible/roles/lyux-base/*`, `projects/lyux-ansible/roles/lyux-profile-salles/*`, `projects/lyux-ansible/roles/lyux-kiosk/*`, `projects/lyux-iso-builder/calamares/*`
 - **Milestone 4 (Veyon Supervision)**:
-  - Exclusive ownership: `projects/lyux-ansible/roles/lyux-profile-prof/*`, `projects/lyux-ansible/roles/lyux-profile-eleve/*`, `projects/lyux-ansible/configs/veyon/*`, `lyux-desktop/applications/station/src/veyon_manager.py`
+  - Exclusive ownership: `projects/lyux-ansible/roles/lyux-profile-prof/*`, `projects/lyux-ansible/roles/lyux-profile-eleve/*`, `projects/lyux-ansible/configs/veyon/*`, `projects/lyux-station/src/veyon_manager.py`
 - **Milestone 5 (Lab Automation)**:
   - Exclusive ownership: `projects/lyux-lab-vm/scripts/*`, `projects/lyux-lab-vm/configs/*`
 - **E2E Testing Track**:

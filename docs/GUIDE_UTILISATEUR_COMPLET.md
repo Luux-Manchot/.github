@@ -81,18 +81,15 @@ Les comptes de test suivants sont pré-provisionnés dans l'annuaire central et 
 ### 👨‍🎓 Comptes Élèves
 | Utilisateur | Identifiant (Login) | Mot de Passe | Classe / Salle | Dossier Personnel Réseau | Partage Classe |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lucas Martin** | `lucas.martin` | `REDACTED` | 1G1 NSI (B204) | `~/Espace_Personnel` (5 Go) | `~/Partages_Classes/1G1_NSI` |
-| **Emma Bernard** | `emma.bernard` | `REDACTED` | 1G1 NSI (B204) | `~/Espace_Personnel` (5 Go) | `~/Partages_Classes/1G1_NSI` |
-| **Hugo Dubois** | `hugo.dubois` | `REDACTED` | 1G2 Sciences (S102) | `~/Espace_Personnel` (5 Go) | `~/Partages_Classes/1G2_Sciences` |
-| **Léa Thomas** | `lea.thomas` | `REDACTED` | 1G2 Sciences (S102) | `~/Espace_Personnel` (5 Go) | `~/Partages_Classes/1G2_Sciences` |
+| **Élève Test 1** | `eleve.test1` | `<mot-de-passe-généré-au-déploiement>` | 1G1 NSI (B204) | `~/Espace_Personnel` (5 Go) | `~/Partages_Classes/1G1_NSI` |
+| **Élève Test 2** | `eleve.test2` | `<mot-de-passe-généré-au-déploiement>` | 1G2 Sciences (S102) | `~/Espace_Personnel` (5 Go) | `~/Partages_Classes/1G2_Sciences` |
 
 ### 👩‍🏫 Comptes Enseignants & Vie Scolaire
 | Utilisateur | Identifiant (Login) | Mot de Passe | Rôle & Salle | Droits Spécifiques |
 | :--- | :--- | :--- | :--- | :--- |
-| **M. Thomas Durand** | `thomas.durand` | `REDACTED` | Enseignant NSI (B204) | Veyon Master B204, Écriture dans *Distribution*, Accès *Dépôt de devoirs* |
-| **Mme Sophie Leroy** | `sophie.leroy` | `REDACTED` | Enseignante Sciences (S102) | Veyon Master S102, Écriture dans *Distribution*, Accès *Dépôt de devoirs* |
-| **Claire Fontaine** | `claire.viesco` | `REDACTED` | Responsable Vie Scolaire | Gestion des absences, accès GLPI, réinitialisation de mots de passe |
-| **Administrateur IT** | `lyux-admin` | `REDACTED` | Administrateur Système | Droits `sudo`, accès Cockpit, LAM et configuration globale |
+| **Enseignant Test** | `prof.test1` | `<mot-de-passe-généré-au-déploiement>` | Enseignant NSI (B204) | Veyon Master B204, Écriture dans *Distribution*, Accès *Dépôt de devoirs* |
+| **Vie Scolaire Test** | `viesco.test1` | `<mot-de-passe-généré-au-déploiement>` | Responsable Vie Scolaire | Gestion des absences, accès GLPI, réinitialisation de mots de passe |
+| **Administrateur IT** | `lyux-admin` | `<mot-de-passe-défini-à-l-OOBE>` | Administrateur Système | Droits `sudo`, accès Cockpit, LAM et configuration globale |
 
 ---
 
@@ -193,7 +190,7 @@ Pour signaler une panne matérielle ou logicielle (écran cassé, clavier manqua
    - Le nom exact de la machine et de la salle.
    - L'identifiant de la session ouverte.
    - Une capture d'écran optionnelle.
-4. L'administrateur retrouve tous les tickets centralisés sur **`http://localhost:8085`** (login `glpi` / mot de passe `glpi`).
+4. L'administrateur retrouve tous les tickets centralisés sur **`https://glpi.lyux.lan`** (identifiants configurés lors du déploiement).
 
 ---
 
