@@ -31,5 +31,6 @@ Les issues sont réparties par dépôt : merci d'ouvrir chaque demande dans le c
 
 ---
 
-Projet conçu et développé par **FlowCreativeStudio** · Florian ([@NayrolfRdgs](https://github.com/NayrolfRdgs)) · contact@flowcrea.fr  
+Projet **principalement conçu et codé** par **FlowCreativeStudio** · Florian ([@NayrolfRdgs](https://github.com/NayrolfRdgs)) · contact@flowcrea.fr  
+Avec l'assistance d'**Antigravity** pour la vérification de sécurité, la création des scripts de test et la rédaction de la documentation.  
 *Opération Manchot — Système d'exploitation & infrastructure libre pour lycées et collèges.*
