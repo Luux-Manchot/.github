@@ -78,8 +78,9 @@ Le serveur Docker tourne déjà sur votre machine. Vous pouvez tester l'ensemble
 ---
 
 ## 📚 Documentation Complète
-Pour une lecture approfondie de la méthodologie de migration, des contraintes matérielles, du RGPD et du choix des logiciels de substitution, consultez le dossier [`docs/`](file:///g:/Pro/.Dev/Lycee/Op%C3%A9rationManchot/docs) :
-* [Architecture technique détaillée](file:///g:/Pro/.Dev/Lycee/Op%C3%A9rationManchot/docs/architecture.md)
-* [Matrice de compatibilité logicielle](file:///g:/Pro/.Dev/Lycee/Op%C3%A9rationManchot/docs/logiciels-compatibilite.md)
-* [Guide de déploiement en salle pilote](file:///g:/Pro/.Dev/Lycee/Op%C3%A9rationManchot/docs/guide-deploiement-salle.md)
-* [Conformité RGPD & Cadre Légal](file:///g:/Pro/.Dev/Lycee/Op%C3%A9rationManchot/docs/rgpd-conformite.md)
+Pour une lecture approfondie de la méthodologie de migration, des contraintes matérielles, du RGPD et du choix des logiciels de substitution, consultez les wikis et docs des repos :
+* [Architecture technique détaillée](../../lyux-server/docs/architecture.md) *(repo `lyux-server`)*
+* [Matrice de compatibilité logicielle](https://github.com/Luux-Manchot/lyux-desktop/wiki/Logiciels-et-compatibilite) *(wiki `lyux-desktop`)*
+* [Guide de déploiement en salle pilote](https://github.com/Luux-Manchot/lyux-desktop/wiki/Deploiement-salle-pilote) *(wiki `lyux-desktop`)*
+* [Conformité RGPD & Cadre Légal](../../lyux-server/docs/rgpd-conformite.md) *(repo `lyux-server`)*
+* Docs build / ISO : [`os-builder/docs/`](https://github.com/Luux-Manchot/lyux-os-builder/tree/master/docs) *(pas de wiki dédié)*
